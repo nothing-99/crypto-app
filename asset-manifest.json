@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/crypto-app/static/css/main.ec4799c8.css",
+    "main.js": "/crypto-app/static/js/main.f044dc63.js",
+    "static/js/453.3f918094.chunk.js": "/crypto-app/static/js/453.3f918094.chunk.js",
+    "index.html": "/crypto-app/index.html",
+    "main.ec4799c8.css.map": "/crypto-app/static/css/main.ec4799c8.css.map",
+    "main.f044dc63.js.map": "/crypto-app/static/js/main.f044dc63.js.map",
+    "453.3f918094.chunk.js.map": "/crypto-app/static/js/453.3f918094.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ec4799c8.css",
+    "static/js/main.f044dc63.js"
+  ]
+}
